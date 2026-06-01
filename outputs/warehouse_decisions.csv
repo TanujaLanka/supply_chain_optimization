@@ -1,0 +1,9 @@
+warehouse,lat,lon,fixed_cost,capacity,open
+Los Angeles,34.05,-118.24,250000,9000,False
+New York,40.71,-74.01,300000,9000,True
+Sao Paulo,-23.55,-46.63,180000,7000,True
+London,51.51,-0.13,320000,8000,False
+Frankfurt,50.11,8.68,280000,8000,True
+Dubai,25.2,55.27,200000,7000,False
+Singapore,1.35,103.82,260000,8000,True
+Shanghai,31.23,121.47,230000,9000,False

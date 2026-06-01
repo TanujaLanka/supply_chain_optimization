@@ -1,0 +1,5 @@
+scenario,n_open,open_warehouses,fixed,shipping,total,vs_baseline_%
+Baseline,4,"New York, Sao Paulo, Frankfurt, Singapore",1020000,1227592.4187812412,2247592.4187812414,0.0
+Demand +20%,4,"New York, Sao Paulo, Frankfurt, Singapore",1020000,1473110.902537489,2493110.9025374893,10.9
+Freight +15%,4,"New York, Sao Paulo, Frankfurt, Singapore",1020000,1411731.281598427,2431731.2815984273,8.2
+Demand+Freight,4,"New York, Sao Paulo, Frankfurt, Singapore",1020000,1694077.5379181125,2714077.5379181122,20.8
